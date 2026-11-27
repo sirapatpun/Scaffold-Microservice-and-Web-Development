@@ -3,6 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
     <title>ร้านตัวอย่าง — บทเรียน HTML สัปดาห์ที่ 1</title>
   </head>
   <body>
@@ -34,20 +35,28 @@
         <h2 id="cart-title">ตะกร้าตัวอย่าง</h2>
         <p>ยังไม่มีสินค้าในตะกร้า</p>
       </section>
-      <form>
-        <label for="productId">สินค้าที่สนใจ</label>
-         <select id="productId" name="productId" required>            
-            <option value="notebook">สมุดบันทึก</option>
-            <option value="pen">ปากกา</option>
-         </select>       
-        <label for="quantity">จำนวนที่สนใจ</label>
-        <input type="number" id="quantity" name="quantity" min="1">              
-        <button type="submit">ทดลองส่งข้อมูล</button>
-      </form>
+
+        <form class="interest-form">
+          <div class="field">
+            <label for="productId">สินค้าที่สนใจ</label>
+            <select id="productId" name="productId" required>
+              <option value="notebook">สมุดบันทึก</option>
+              <option value="pen">ปากกา</option>
+            </select>
+            </div>
+            <div class="field">
+              <label for="quantity">จำนวนที่สนใจ</label>
+              <input type="number" id="quantity" name="quantity" min="1" step="1"required>
+            </div>
+          <button type="submit">ทดลองส่งข้อมูล</button>
+          <button type="reset">คืนค่าเริ่มต้น</button>
+        </form>      
     </main>
 
     <footer>
       <p>ตัวอย่างสำหรับฝึกอ่านโครงสร้างเอกสารและ DOM</p>
+      <a href="#">เริ่มตัวอย่างใหม่</a>
     </footer>
   </body>
 </html>
+
