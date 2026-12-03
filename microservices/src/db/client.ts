@@ -8,6 +8,6 @@ const databasePath = Bun.env.DATABASE_PATH ?? "./data/catalog.sqlite";
 mkdirSync(dirname(resolve(databasePath)), { recursive: true });
 
 export const sqlite = new Database(databasePath);
-sqlite.exec("PRAGMA foreign_keys = ON;");
+sqlite.run("PRAGMA foreign_keys = ON;");
 
 export const db = drizzle(sqlite, { schema });
