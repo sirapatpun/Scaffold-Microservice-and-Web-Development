@@ -8,6 +8,13 @@
       "when": 1791368063589,
       "tag": "0000_equal_prodigy",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796268331752,
+      "tag": "0001_regular_maverick",
+      "breakpoints": true
     }
   ]
 }
