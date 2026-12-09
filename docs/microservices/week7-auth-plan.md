@@ -1,3 +1,5 @@
+Week 7 Authentication Plan
+
 เงื่อนไข และ response ที่คาด พร้อมสถานะ PROPOSED
 
 | Endpoint | Session | ผู้ใช้ / role | Status | Response body | ข้อมูลที่ห้ามคืน | เหตุผล |
