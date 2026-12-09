@@ -2,7 +2,7 @@ Week 7 Authentication Demo Contract
 
 Status: PROPOSED — local teaching fixture only
 
-GET /api/v1/week7/demo/resources
+Endpoint: GET /api/v1/week7/demo/resources
 
 | Cookie / session | ผู้ใช้ / role | Status ที่คาด | Response body ที่คาด | ข้อมูลที่ห้ามคืน |
 | --- | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ GET /api/v1/week7/demo/resources
 | buyer | buyer | 200 | {"data":[{"id":"res-201","code":"ADP-USB-C-01","name":"USB-C Adapter"},{"id":"res-202","code":"KBD-WL-02","name":"Wireless Keyboard"}]} | ข้อมูล admin audit |
 | admin | admin | 200 | {"data":[{"id":"res-201","code":"ADP-USB-C-01","name":"USB-C Adapter"},{"id":"res-202","code":"KBD-WL-02","name":"Wireless Keyboard"}]} | ข้อมูล admin audit จาก endpoint นี้ |
 
-GET /api/v1/week7/demo/admin/audit
+Endpoint: GET /api/v1/week7/demo/admin/audit
 
 | Cookie / session | ผู้ใช้ / role | Status ที่คาด | Response body ที่คาด | ข้อมูลที่ห้ามคืน |
 | --- | --- | --- | --- | --- |
