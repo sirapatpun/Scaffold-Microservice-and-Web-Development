@@ -1,4 +1,4 @@
-Week 7 Authentication Demo Contract
+## Week 7 Authentication Demo Contract
 
 Status: PROPOSED — local teaching fixture only
 
