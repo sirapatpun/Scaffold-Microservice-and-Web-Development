@@ -1,3 +1,5 @@
+Week 7 Authentication Demo Contract
+
 Status: PROPOSED — local teaching fixture only
 
 GET /api/v1/week7/demo/resources
