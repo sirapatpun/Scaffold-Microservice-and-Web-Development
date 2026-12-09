@@ -19,4 +19,5 @@ Endpoint: GET /api/v1/week7/demo/admin/audit
 | unknown | ไม่มี | 401 | {"error":{"code":"UNAUTHENTICATED"}} | ข้อมูล admin audit |
 | buyer | buyer | 403 | {"error":{"code":"FORBIDDEN"}} | ข้อมูล admin audit |
 | admin | admin | 200 | {"data":{"allowed":true}} | ข้อมูลอื่นนอกขอบเขต |
+
 ข้อจำกัด: เป็นข้อเสนอ demo เท่านั้น ยังไม่ได้รับรอง ไม่ใช่ระบบ login จริง และไม่มีการส่ง contract นี้ให้ Web ใช้
