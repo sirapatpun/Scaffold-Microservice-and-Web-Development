@@ -1,5 +1,6 @@
 import { Elysia, t } from "elysia";
 import { getCatalogProducts } from "./catalog";
+import { authDemoRoutes } from './auth';
 
 const CatalogProductSchema = t.Object({
   id: t.String(),
@@ -56,4 +57,4 @@ export const app = new Elysia().get(
     },
   },
 )
-
+.use(authDemoRoutes);
