@@ -1,5 +1,5 @@
 import type { PageLoad } from './$types';
-import { isResourceList } from '$lib/week7/resource';
+import { isResourceList } from '#lib/week7/resource.js';
 
 export const load: PageLoad = async ({ fetch }) => {
   try {
