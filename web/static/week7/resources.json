@@ -1,0 +1,4 @@
+[
+  { "id": "res-201", "code": "ADP-USB-C-01", "name": "USB-C Adapter", "isActive": true },
+  { "id": "res-202", "code": "KBD-WL-02", "name": "Wireless Keyboard", "isActive": true }
+]
