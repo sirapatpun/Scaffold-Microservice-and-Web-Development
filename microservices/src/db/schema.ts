@@ -1,3 +1,4 @@
+
 import { integer, sqliteTable, text } from "drizzle-orm/sqlite-core";
 
 export const products = sqliteTable("products", {
@@ -27,7 +28,7 @@ export const orderItems = sqliteTable("order_items", {
   id: text("id").primaryKey(),
   orderId: text("order_id")
     .notNull()
-    .references(() => orders.id, { onDelete: "cascade" }),
+    .references(() => orders.id),
   productId: text("product_id")
     .notNull()
     .references(() => products.id),
